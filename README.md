@@ -13,14 +13,6 @@ Minor project for the **Embedded Systems Job Bridge Program (Week 2)** using an 
 | `25 °C` to below `35 °C` | `150` | Medium speed |
 | `35 °C` and above | `255` | Full speed |
 
-## Circuit & Safety Notes
-
-- **TMP36:** `+Vs` → UNO `5V`, `Vout` → UNO `A0`, `GND` → Common `GND`
-- **PWM Drive:** UNO `D9` → `1 kΩ` resistor → PN2222 **Base**
-- **Low-Side Switch (PN2222):** **Emitter** → Common `GND`, **Collector** → DC Motor negative
-- **Flyback Protection (1N4007):** **Cathode** (banded end) → External `+5V` / Motor positive; **Anode** → Collector / Motor negative
-- **Common Ground:** External 5 V supply negative tied to UNO `GND` (never power the motor directly from an Arduino GPIO pin)
-
 ## How PWM Controls Motor Speed
 
 Pulse-Width Modulation (PWM) switches digital pin `D9` between `0 V` and `5 V` at a fixed frequency. Changing the duty cycle (`0/255`, `150/255`, `255/255`) varies the average power delivered to the DC motor through the PN2222 transistor, adjusting rotational speed while keeping peak voltage logic-compatible.
