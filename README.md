@@ -29,6 +29,6 @@ Pulse-Width Modulation (PWM) switches digital pin `D9` between `0 V` and `5 V` a
 
 | Test Condition | Observed Output | Screenshot |
 | :--- | :--- | :--- |
-| Low temperature | `temperature = 20 C`, `pwm = 0` | ![20 C OFF](20 C OFF.png) |
-| Medium temperature | `temperature = 30 C`, `pwm = 150` | ![30 C Medium](30 C Medium.png) |
-| High temperature | `temperature = 40 C`, `pwm = 255` | ![40 C Full Speed](40 C Full Speed.png) |
+| Low temperature | `temperature = 20 C`, `pwm = 0` | ![20 C OFF](20-C-OFF.png) |
+| Medium temperature | `temperature = 30 C`, `pwm = 150` | ![30 C Medium](30-C-Medium.png) |
+| High temperature | `temperature = 40 C`, `pwm = 255` | ![40 C Full Speed](40-C-Full-Speed.png) |
