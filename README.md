@@ -3,7 +3,7 @@
 Minor project for the **Embedded Systems Job Bridge Program (Week 2)** using an Arduino UNO, TMP36 analog temperature sensor, PN2222 NPN low-side PWM driver, 1N4007 flyback diode, and a separate 5 V DC motor supply.
 
 - **Tinkercad Simulation:** https://www.tinkercad.com/things/0Kbrj1VYQoo-automatic-temperature-based-fan-speed-control
-- **Source Code:** [src/code.c](src/code.c)
+- **Source Code:** [code.c](code.c)
 
 ## Control Thresholds & PWM Behavior
 
@@ -29,6 +29,6 @@ Pulse-Width Modulation (PWM) switches digital pin `D9` between `0 V` and `5 V` a
 
 | Test Condition | Observed Output | Screenshot |
 | :--- | :--- | :--- |
-| Low temperature | `temperature = 20.87 C`, `pwm = 0` | ![20.87 C OFF](assets/serial_20C_pwm0.png) |
-| Medium temperature | `temperature = 30.16 C`, `pwm = 150` | ![30.16 C Medium](assets/serial_30C_pwm150.png) |
-| High temperature | `temperature = 40.91 C`, `pwm = 255` | ![40.91 C Full Speed](assets/serial_40C_pwm255.png) |
+| Low temperature | `temperature = 20.87 C`, `pwm = 0` | ![20.87 C OFF](serial_20C_pwm0.png) |
+| Medium temperature | `temperature = 30.16 C`, `pwm = 150` | ![30.16 C Medium](serial_30C_pwm150.png) |
+| High temperature | `temperature = 40.91 C`, `pwm = 255` | ![40.91 C Full Speed](serial_40C_pwm255.png) |
